@@ -57,8 +57,10 @@ label{display:block;font-size:14px;font-weight:700;margin-bottom:5px}
 /* hero */
 .hero{position:relative;background:radial-gradient(900px 500px at 80% 20%,#24402f,transparent),var(--deep);color:#fff;overflow:hidden}
 .hero canvas.bg{position:absolute;inset:0;width:100%;height:100%}
-.hero .in{position:relative;z-index:1;max-width:1120px;margin:auto;padding:150px 20px 640px;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1300px;z-index:0;pointer-events:none;background:linear-gradient(to bottom,rgba(246,248,245,0) 0%,rgba(246,248,245,0.000) 30.0%,rgba(246,248,245,0.005) 32.9%,rgba(246,248,245,0.020) 35.8%,rgba(246,248,245,0.043) 38.8%,rgba(246,248,245,0.074) 41.7%,rgba(246,248,245,0.112) 44.6%,rgba(246,248,245,0.156) 47.5%,rgba(246,248,245,0.206) 50.4%,rgba(246,248,245,0.259) 53.3%,rgba(246,248,245,0.316) 56.2%,rgba(246,248,245,0.376) 59.2%,rgba(246,248,245,0.438) 62.1%,rgba(246,248,245,0.500) 65.0%,rgba(246,248,245,0.562) 67.9%,rgba(246,248,245,0.624) 70.8%,rgba(246,248,245,0.684) 73.8%,rgba(246,248,245,0.741) 76.7%,rgba(246,248,245,0.794) 79.6%,rgba(246,248,245,0.844) 82.5%,rgba(246,248,245,0.888) 85.4%,rgba(246,248,245,0.926) 88.3%,rgba(246,248,245,0.957) 91.2%,rgba(246,248,245,0.980) 94.2%,rgba(246,248,245,0.995) 97.1%,#f6f8f5 100%)}
+.hero .in{position:relative;z-index:1;max-width:1120px;margin:auto;padding:150px 20px 250px;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:350px;z-index:0;pointer-events:none;background:linear-gradient(to bottom,rgba(246,248,245,0.000) 0.0%,rgba(246,248,245,0.001) 5.6%,rgba(246,248,245,0.005) 11.1%,rgba(246,248,245,0.012) 16.7%,rgba(246,248,245,0.021) 22.2%,rgba(246,248,245,0.032) 27.8%,rgba(246,248,245,0.046) 33.3%,rgba(246,248,245,0.062) 38.9%,rgba(246,248,245,0.079) 44.4%,rgba(246,248,245,0.099) 50.0%,rgba(246,248,245,0.120) 55.6%,rgba(246,248,245,0.143) 61.1%,rgba(246,248,245,0.167) 66.7%,rgba(246,248,245,0.192) 72.2%,rgba(246,248,245,0.219) 77.8%,rgba(246,248,245,0.247) 83.3%,rgba(246,248,245,0.276) 88.9%,rgba(246,248,245,0.306) 94.4%,rgba(246,248,245,0.336) 100.0%)}
+.hero-tail{height:550px;margin-bottom:-550px;position:relative;z-index:0;pointer-events:none;background:linear-gradient(to bottom,#606b64 0.0%,#6a746e 5.0%,#747e78 10.0%,#7e8782 15.0%,#89918c 20.0%,#939b96 25.0%,#9da49f 30.0%,#a7aea9 35.0%,#b1b7b3 40.0%,#bbc0bc 45.0%,#c4c8c4 50.0%,#ccd1cd 55.0%,#d4d8d4 60.0%,#dbdfdb 65.0%,#e2e5e2 70.0%,#e8ebe7 75.0%,#edefec 80.0%,#f1f3f0 85.0%,#f4f6f3 90.0%,#f5f7f4 95.0%,#f6f8f5 100.0%)}
+.hero canvas.bg{-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 55%,transparent 92%);mask-image:linear-gradient(to bottom,#000 0,#000 55%,transparent 92%)}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:6px 14px 6px 11px;border-radius:999px;background:rgba(159,224,184,.1);border:1px solid rgba(159,224,184,.28);color:var(--glow);font-size:13px;font-weight:700;letter-spacing:.02em;margin-bottom:22px}
 .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--glow);box-shadow:0 0 10px var(--glow)}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
@@ -74,8 +76,8 @@ label{display:block;font-size:14px;font-weight:700;margin-bottom:5px}
 .dest b{color:var(--glow);display:inline-block}
 .dest-cap{text-align:center;color:#9fb5a7;font-size:14px;margin-top:10px}
 /* secciones home */
-.sec{max-width:1120px;margin:auto;padding:80px 20px 0}
-.kicker{display:block;font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--leaf);margin-bottom:12px}
+.sec{max-width:1120px;margin:auto;padding:80px 20px 0;position:relative;z-index:1}
+.kicker{display:block;font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--moss);margin-bottom:12px}
 #como{scroll-margin-top:90px}
 .sec h2{font-size:clamp(28px,4vw,40px);max-width:20ch;margin-bottom:34px}
 .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
@@ -84,7 +86,7 @@ label{display:block;font-size:14px;font-weight:700;margin-bottom:5px}
 .how .n{width:44px;height:44px;border-radius:13px;background:var(--mist);color:var(--moss);display:grid;place-items:center;font-size:19px;font-weight:800;line-height:1;margin-bottom:18px}
 .how h3{font-size:20px;margin-bottom:6px}.how p{color:var(--mute);margin:0}
 .cmp{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-@media(max-width:860px){.hero .in,.cmp{grid-template-columns:1fr}.hero .in{padding-top:120px;padding-bottom:480px;gap:40px}.hero::after{height:900px}}
+@media(max-width:860px){.hero .in,.cmp{grid-template-columns:1fr}.hero .in{padding-top:120px;padding-bottom:190px;gap:40px}.hero::after{height:300px}.hero-tail{height:470px;margin-bottom:-470px}}
 .cmp>div{border-radius:20px;padding:30px;background:var(--mist);border:1.5px solid var(--line)}
 .cmp .d{background:linear-gradient(160deg,#1c3326,var(--deep));color:#fff;border-color:transparent;box-shadow:0 26px 50px -24px rgba(20,35,27,.55)}
 .cmp h3{margin-bottom:14px;font-size:22px}.cmp ul{margin:0;padding:0;list-style:none;color:inherit}.cmp li{margin-bottom:10px;padding-left:28px;position:relative}
@@ -199,6 +201,7 @@ dialog[open]{animation:rise .3s both}
         <div class="dest"><small>Hoy lleva a</small><b id="tick">Menú de verano</b></div>
         <div class="dest-cap">El código no cambia. El destino sí.</div></div>
     </div></div>
+  <div class="hero-tail" aria-hidden="true"></div>
   <div class="sec reveal" id="como"><span class="kicker">Paso a paso</span><h2>Así funciona</h2>
     <div class="how">
       <div><div class="n">1</div><h3>Pega tu enlace</h3><p>Una página web, un menú en PDF o tu perfil. Tú eliges.</p></div>
